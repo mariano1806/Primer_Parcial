@@ -1,0 +1,17 @@
+{
+  "name": "ejercicios",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "start": "tsx src/app.ts",
+    "ejercicio1": "tsx src/ejercicio1.ts",
+    "ejercicio2": "tsx src/ejercicio2.ts",
+    "ejercicio3": "tsx src/ejercicio3.ts",
+    "ejercicio4": "tsx src/ejercicio4.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.0",
+    "typescript": "^5.6.3"
+  }
+}
